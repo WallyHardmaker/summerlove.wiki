@@ -9,7 +9,7 @@
  * Disc 1, Track 1 - Crystal Japan 
  * Disc 1, Track 2 - Seviyorum, Sevmiyorum 
  * Disc 1, Track 3 - Ye Laal Rang
- * Disc 1, Track 4 - You Can Call Me All 
+ * Disc 1, Track 4 - You Can Call Me Al
  
 [Disc 2 and others a headache for a latter time]
 
