@@ -162,7 +162,7 @@ Episode 1 is all about Fujiko trying to find Yamada so they can go onto this mis
 
 **Eyebrow Shape:** arched thick brow
 
-**Eye Color:** Yellow
+**Eye Color:** Red
 
 **Haircut:** Medium-long crop cut
 
